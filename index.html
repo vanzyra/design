@@ -1,0 +1,214 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <style>
+    :root {
+      --pink: #F7CBCA;
+      --light-green: #D0D9D3;
+      --white: #F1F7F7;
+      --grey: #D6E5E5;
+      --aqua: #B0D7D8;
+      --dark: #5D6B6B;
+    }* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: var(--white);
+  color: var(--dark);
+  line-height: 1.6;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.3);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  z-index: 1000;
+}
+
+header h1 {
+  color: var(--dark);
+  font-size: 22px;
+}
+
+header nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: var(--dark);
+  font-weight: 500;
+}
+
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10%;
+  background: linear-gradient(135deg, var(--pink), var(--aqua));
+  color: var(--dark);
+}
+
+.hero img {
+  width: 300px;
+  border-radius: 20px;
+}
+
+.hero-text h2 {
+  font-size: 48px;
+}
+
+section {
+  padding: 80px 10%;
+}
+
+.about {
+  background: var(--grey);
+  border-radius: 20px;
+  padding: 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.about img {
+  width: 250px;
+  border-radius: 20px;
+}
+
+.services, .works, .experience, .skills, .contact {
+  margin-top: 60px;
+}
+
+h2.section-title {
+  font-size: 36px;
+  margin-bottom: 30px;
+  color: var(--dark);
+}
+
+.service-list, .work-list, .exp-list, .skill-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: var(--light-green);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact input, .contact textarea {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  background: var(--grey);
+}
+
+.contact button {
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: var(--dark);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: var(--dark);
+  color: white;
+  margin-top: 40px;
+}
+
+  </style>
+</head>
+<body>  <header>
+    <h1>My Portfolio</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#works">Works</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>  <section class="hero">
+    <div class="hero-text">
+      <h2>Hello, I am <br> <span style="color:var(--pink)">Web Developer + UX Designer</span></h2>
+      <p>I build modern websites and user experiences with clean design and functionality.</p>
+    </div>
+    <img src="https://via.placeholder.com/300" alt="Profile Picture">
+  </section>  <section id="about" class="about">
+    <div>
+      <h2>About Me</h2>
+      <p>Hello! My name is Nguyen Duc Thang. I am a UX/UI Designer & Web Developer. I love creating modern and functional designs, solving problems, and improving user experience.</p>
+      <p><b>Contact:</b><br>Email: example@mail.com<br>Phone: +62 8123456789</p>
+    </div>
+    <img src="https://via.placeholder.com/250" alt="About Picture">
+  </section>  <section id="services" class="services">
+    <h2 class="section-title">My Services</h2>
+    <div class="service-list">
+      <div class="card">Branding Design</div>
+      <div class="card">UI/UX Design</div>
+      <div class="card">Web Design</div>
+      <div class="card">App Design</div>
+    </div>
+  </section>  <section id="works" class="works">
+    <h2 class="section-title">My Works</h2>
+    <div class="work-list">
+      <div class="card">Project 1</div>
+      <div class="card">Project 2</div>
+      <div class="card">Project 3</div>
+      <div class="card">Project 4</div>
+    </div>
+  </section>  <section id="experience" class="experience">
+    <h2 class="section-title">My Experience & Education</h2>
+    <div class="exp-list">
+      <div class="card">Lead Developer (2022 - Now)</div>
+      <div class="card">Full Stack Developer (2020 - 2022)</div>
+      <div class="card">UI Designer (2018 - 2020)</div>
+      <div class="card">Graphic Design Course (2017)</div>
+    </div>
+  </section>  <section id="skills" class="skills">
+    <h2 class="section-title">My Skills</h2>
+    <div class="skill-list">
+      <div class="card">HTML / CSS</div>
+      <div class="card">JavaScript</div>
+      <div class="card">Figma</div>
+      <div class="card">Photoshop</div>
+      <div class="card">Illustrator</div>
+      <div class="card">WordPress</div>
+    </div>
+  </section>  <section id="contact" class="contact">
+    <h2 class="section-title">Let's Work Together!</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>  <footer>
+    <p>© 2025 My Portfolio. All rights reserved.</p>
+  </footer></body>
+  </html>
